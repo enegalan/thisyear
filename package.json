@@ -1,0 +1,40 @@
+{
+  "name": "thisyear",
+  "version": "1.0.0",
+  "description": "A minimal, offline-first mobile app to set, track, and reflect on your yearly goals.",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enegalan/thisyear.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/enegalan/thisyear/issues"
+  },
+  "homepage": "https://github.com/enegalan/thisyear#readme",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "^54.0.33",
+    "expo-router": "~6.0.23",
+    "expo-sqlite": "~16.0.10",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.13",
+    "@types/react-native": "^0.72.8",
+    "babel-preset-expo": "^54.0.10",
+    "typescript": "^5.9.3"
+  }
+}
